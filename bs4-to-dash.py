@@ -3,7 +3,7 @@ download the documentation of 'Beautiful Soup 4' and generate a 'docset' (offlin
 
 based on: https://github.com/iamaziz/bs4-dash by @iamaziz (Aziz Alto)
 rewritten for Python 3 by: @iNtEgraIR2021 (Petra Mirelli) 2021-2022
-rewritten by MiniMax-M2.1🧙‍♂️, scillidan🤡 2026
+rewritten by MiniMax-M2.1🧙, scillidan🤡 2026
 """
 
 import json
